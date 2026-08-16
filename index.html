@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MeSaMi — Daily | Home | Lifestyle</title>
+  <meta name="description" content="MeSaMi — দৈনন্দিন, ঘর ও লাইফস্টাইলের প্রয়োজনীয় পণ্যের অনলাইন শপ।">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home" aria-label="MeSaMi Home">
+      <span class="logo-mark">MSM</span>
+      <span class="logo-text">MeSaMi</span>
+    </a>
+    <nav>
+      <a href="#home">হোম</a>
+      <a href="#products">পণ্য</a>
+      <a href="#about">আমাদের সম্পর্কে</a>
+      <a href="#contact">যোগাযোগ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">DAILY • HOME • LIFESTYLE</p>
+        <h1>প্রয়োজনীয় জিনিস,<br><span>এক জায়গায়।</span></h1>
+        <p class="hero-copy">MeSaMi-তে থাকছে দৈনন্দিন ব্যবহার, ঘর সাজানো ও লাইফস্টাইলের বাছাই করা পণ্য।</p>
+        <a class="btn" href="#products">পণ্য দেখুন</a>
+      </div>
+      <div class="hero-card">
+        <div class="circle-logo">MSM</div>
+        <h3>MeSaMi</h3>
+        <p>Simple things, better living.</p>
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">OUR PRODUCTS</p>
+        <h2>আমাদের পণ্য</h2>
+        <p>নিচের জায়গাগুলোতে তোমাদের আসল পণ্যের ছবি, নাম ও দাম বসিয়ে দিও।</p>
+      </div>
+
+      <div class="products">
+        <article class="product">
+          <div class="product-image">পণ্যের ছবি</div>
+          <div class="product-info">
+            <span>Natural</span>
+            <h3>সজনে পাতার গুঁড়া</h3>
+            <p>100g • প্যাকেট</p>
+            <strong>৳ 00</strong>
+            <button onclick="orderProduct('সজনে পাতার গুঁড়া')">অর্ডার করুন</button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-image">পণ্যের ছবি</div>
+          <div class="product-info">
+            <span>Daily</span>
+            <h3>স্টাইলিশ ছাতা</h3>
+            <p>দৈনন্দিন ব্যবহারের জন্য</p>
+            <strong>৳ 00</strong>
+            <button onclick="orderProduct('স্টাইলিশ ছাতা')">অর্ডার করুন</button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-image">পণ্যের ছবি</div>
+          <div class="product-info">
+            <span>Home</span>
+            <h3>হোম ডেকোর আইটেম</h3>
+            <p>ঘর সাজানোর ছোট পণ্য</p>
+            <strong>৳ 00</strong>
+            <button onclick="orderProduct('হোম ডেকোর আইটেম')">অর্ডার করুন</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about section">
+      <div>
+        <p class="eyebrow">ABOUT MESAMI</p>
+        <h2>তিন বন্ধুর ছোট্ট উদ্যোগ।</h2>
+      </div>
+      <p>MeSaMi শুরু হচ্ছে তিন বন্ধু—মেহেদী, সায়েম ও মিঠুর উদ্যোগে। আমাদের লক্ষ্য হলো ভালো মানের প্রয়োজনীয় ও সুন্দর পণ্য সহজভাবে মানুষের কাছে পৌঁছে দেওয়া।</p>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div class="section-heading">
+        <p class="eyebrow">CONTACT</p>
+        <h2>অর্ডার বা যোগাযোগ</h2>
+      </div>
+      <div class="contact-box">
+        <p>📱 ফোন: <a href="tel:+8801XXXXXXXXX">01XXXXXXXXX</a></p>
+        <p>💬 WhatsApp: <a href="https://wa.me/8801XXXXXXXXX" target="_blank">Message us</a></p>
+        <p>📘 Facebook: <a href="#" target="_blank">MeSaMi Facebook Page</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> MeSaMi. All rights reserved.</p>
+    <p>Daily | Home | Lifestyle</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
